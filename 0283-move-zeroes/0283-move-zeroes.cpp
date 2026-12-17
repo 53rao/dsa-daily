@@ -1,19 +1,21 @@
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
-        vector<int> soln;
-        for(int num:nums){
-            if(num!=0){
-                soln.emplace_back(num);
-            }
+        int curr=0,next,nz=0;
+        while(curr<nums.size()&&nums[curr]!=0){
+            curr++;nz++;
         }
-        for(int i=0;i<nums.size();i++){
-            if(i<soln.size()){
-                nums[i]=soln[i];
+        next=curr+1;
+        while(next<nums.size()){
+            if(nums[next]!=0){
+                nz++;
+                nums[curr]=nums[next];
+                curr++;
             }
-            else{
-                nums[i]=0;
-            }
+            next++;
+        }
+        for(int i=nz;i<nums.size();i++){
+            nums[i]=0;
         }
     }
 };
