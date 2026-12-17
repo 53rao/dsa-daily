@@ -1,24 +1,15 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-        int left=1,right=1,prev=nums[0],count=1;
-        while(right<nums.size()){
-            while(left<nums.size()&&nums[left]>prev){
-                prev=nums[left];
-                left++;
-                count++;
+        int curr=0,next=1;
+        while(next<nums.size()){
+            if(nums[curr]!=nums[next]){
+                
+                curr++;
+                nums[curr]=nums[next];
             }
-            right=left+1;
-            while(right<nums.size()&&nums[right]<=prev)
-                right++;
-            if(right>=nums.size())
-                break;
-            nums[left]=nums[right];
-            
-            prev=nums[left];
-            count++;
-            left++;
+            next++;
         }
-        return count;
+        return curr+1;
     }
 };
