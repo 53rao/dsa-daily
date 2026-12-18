@@ -383,4 +383,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/53rao/dsa-daily/tree/master/0022-generate-parentheses) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/53rao/dsa-daily/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
