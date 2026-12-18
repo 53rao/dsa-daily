@@ -1,13 +1,12 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        int n=nums.size();
-        map<int,int> mp;
-        for(int num:nums){
-            mp[num]++;
-            if(mp[num]>n/2)
-                return num;
+        int soln=0,count=0;
+        for(int i=0;i<nums.size();i++){
+            if(count==0)
+                soln=nums[i];
+            count+=(nums[i]==soln)?+1:-1;
         }
-        return 0;
+        return soln;
     }
 };
