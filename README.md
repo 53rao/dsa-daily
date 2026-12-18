@@ -13,6 +13,7 @@
 | [0046-permutations](https://github.com/53rao/dsa-daily/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/53rao/dsa-daily/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/53rao/dsa-daily/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/53rao/dsa-daily/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/53rao/dsa-daily/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/53rao/dsa-daily/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/53rao/dsa-daily/tree/master/0078-subsets) |
@@ -61,6 +62,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/53rao/dsa-daily/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/53rao/dsa-daily/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/53rao/dsa-daily/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/53rao/dsa-daily/tree/master/0130-surrounded-regions) |
@@ -270,6 +272,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/53rao/dsa-daily/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/53rao/dsa-daily/tree/master/0735-asteroid-collision) |
 | [3498-reverse-degree-of-a-string](https://github.com/53rao/dsa-daily/tree/master/3498-reverse-degree-of-a-string) |
 ## Number Theory
